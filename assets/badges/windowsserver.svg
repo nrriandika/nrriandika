@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 123 28" width="123" height="28" role="img" aria-label="Windows Server">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Windows Server">
 <title>Windows Server</title>
-<rect x=".75" y=".75" width="121.5" height="26.5" rx="4" fill="#17384F" stroke="#3B7F88" stroke-width="1.5"/><text x="13" y="18.6" textLength="97" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F2F7F8">Windows Server</text>
+<rect x=".5" y=".5" width="149" height="27" rx="4" fill="#17384F"/>
+<path d="M32 .5H4.500a4 4 0 0 0-4 4v19a4 4 0 0 0 4 4H32z" fill="#0078D4"/>
+<rect x=".5" y=".5" width="149" height="27" rx="4" fill="none" stroke="#8FB3B7" stroke-opacity=".35"/>
+<g transform="translate(7 5) scale(.75)" fill="#FFFFFF"><path d="M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623"/></g>
+<text x="42" y="18.600" textLength="97" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F2F7F8">Windows Server</text>
 </svg>

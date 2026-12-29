@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 79 28" width="79" height="28" role="img" aria-label="Web GIS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 106 28" width="106" height="28" role="img" aria-label="Web GIS">
 <title>Web GIS</title>
-<rect x=".75" y=".75" width="77.5" height="26.5" rx="4" fill="#17384F" stroke="#3B7F88" stroke-width="1.5"/><text x="13" y="18.6" textLength="53" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F2F7F8">Web GIS</text>
+<rect x=".5" y=".5" width="105" height="27" rx="4" fill="#17384F"/>
+<path d="M32 .5H4.500a4 4 0 0 0-4 4v19a4 4 0 0 0 4 4H32z" fill="#4264FB"/>
+<rect x=".5" y=".5" width="105" height="27" rx="4" fill="none" stroke="#8FB3B7" stroke-opacity=".35"/>
+<g transform="translate(7 5) scale(.75)" fill="#FFFFFF"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm5.696 14.943c-4.103 4.103-11.433 2.794-11.433 2.794S4.94 10.421 9.057 6.304c2.281-2.281 6.061-2.187 8.45.189s2.471 6.168.189 8.45zm-4.319-7.91l-1.174 2.416-2.416 1.174 2.416 1.174 1.174 2.416 1.174-2.416 2.416-1.174-2.416-1.174-1.174-2.416z"/></g>
+<text x="42" y="18.600" textLength="53" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F2F7F8">Web GIS</text>
 </svg>

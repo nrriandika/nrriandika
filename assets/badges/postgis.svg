@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 28" width="74" height="28" role="img" aria-label="PostGIS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 101 28" width="101" height="28" role="img" aria-label="PostGIS">
 <title>PostGIS</title>
-<rect x=".75" y=".75" width="72.5" height="26.5" rx="4" fill="#17384F" stroke="#3B7F88" stroke-width="1.5"/><text x="13" y="18.6" textLength="48" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F2F7F8">PostGIS</text>
+<rect x=".5" y=".5" width="100" height="27" rx="4" fill="#17384F"/>
+<path d="M32 .5H4.500a4 4 0 0 0-4 4v19a4 4 0 0 0 4 4H32z" fill="#34658A"/>
+<rect x=".5" y=".5" width="100" height="27" rx="4" fill="none" stroke="#8FB3B7" stroke-opacity=".35"/>
+<g transform="translate(7 5) scale(.75)" fill="#FFFFFF"><path fill-rule="evenodd" d="M4.14 4.80L4.59 4.71L5.14 5.07L4.12 6.03L3.87 6.45L3.66 7.27L3.74 7.95L4.26 8.91L5.28 9.94L5.69 10.18L6.10 10.34L6.51 10.31L7.06 9.72L7.61 9.62L8.43 9.21L8.98 8.69L9.67 8.73L10.49 8.19L11.04 8.02L11.73 8.20L12.27 8.47L13.23 9.13L13.75 9.74L14.61 9.85L15.16 10.29L16.39 11.75L17.23 13.03L17.37 13.71L16.89 14.40L16.89 14.67L17.76 15.46L18.48 16.46L18.89 17.28L19.33 18.93L19.35 20.30L19.47 20.71L19.52 21.81L19.95 22.24L20.50 22.41L21.46 22.23L21.58 22.35L21.39 22.63L21.19 22.79L20.50 22.97L20.09 22.96L19.27 22.71L18.99 22.74L16.80 23.75L15.70 24.07L10.77 24.06L9.26 23.62L8.05 22.90L7.96 22.35L8.49 21.26L8.50 15.91L8.63 15.36L8.59 14.95L8.20 14.54L7.61 14.19L6.59 13.17L6.24 12.42L4.46 11.69L3.50 10.97L3.06 10.42L2.65 9.60L2.34 8.50L2.34 7.68L2.64 6.72L3.09 5.85L4.14 4.80Z"/><circle cx="6.24" cy="2.33" r="2.33" fill="#8FE0B0"/></g>
+<text x="42" y="18.600" textLength="48" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F2F7F8">PostGIS</text>
 </svg>

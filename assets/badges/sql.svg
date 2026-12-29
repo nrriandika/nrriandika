@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51 28" width="51" height="28" role="img" aria-label="SQL">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78 28" width="78" height="28" role="img" aria-label="SQL">
 <title>SQL</title>
-<rect x=".75" y=".75" width="49.5" height="26.5" rx="4" fill="#17384F" stroke="#3B7F88" stroke-width="1.5"/><text x="13" y="18.6" textLength="25" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F2F7F8">SQL</text>
+<rect x=".5" y=".5" width="77" height="27" rx="4" fill="#17384F"/>
+<path d="M32 .5H4.500a4 4 0 0 0-4 4v19a4 4 0 0 0 4 4H32z" fill="#3B7F88"/>
+<rect x=".5" y=".5" width="77" height="27" rx="4" fill="none" stroke="#8FB3B7" stroke-opacity=".35"/>
+<g transform="translate(7 5) scale(.75)" fill="#FFFFFF"><path d="M12 1.5c-5 0-9 1.6-9 3.8v13.4c0 2.200 4 3.800 9 3.800s9-1.600 9-3.800V5.300c0-2.200-4-3.800-9-3.800z"/><path d="M3 5.300c0 2.100 4 3.800 9 3.800s9-1.700 9-3.800M3 12c0 2.100 4 3.800 9 3.800s9-1.700 9-3.800" fill="none" stroke="#3B7F88" stroke-width="1.700"/></g>
+<text x="42" y="18.600" textLength="25" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F2F7F8">SQL</text>
 </svg>
