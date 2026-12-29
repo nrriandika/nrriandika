@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 186" width="720" height="186" role="img" aria-label="Pipeline stages: landing, bronze, silver, gold, then a quality gate before publishing; rejected records go to quarantine">
+<title>Pipeline stages: landing, bronze, silver, gold, then a quality gate before publishing; rejected records go to quarantine</title>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><path d="M126 56h25" stroke="#A3B5C1" stroke-width="2.4"/><path d="M157 56l-10-6v12z" fill="#A3B5C1"/>
+<rect x="14" y="26" width="112" height="60" rx="4" fill="#173A48" stroke="#EAF2F4" stroke-width="2"/><text x="70.0" y="63" text-anchor="middle" fill="#EAF2F4" font-size="20" font-weight="600">Landing</text>
+<path d="M272 56h25" stroke="#A3B5C1" stroke-width="2.4"/><path d="M303 56l-10-6v12z" fill="#A3B5C1"/>
+<rect x="160" y="26" width="112" height="60" rx="4" fill="#173A48" stroke="#EAF2F4" stroke-width="2"/><text x="216.0" y="63" text-anchor="middle" fill="#EAF2F4" font-size="20" font-weight="600">Bronze</text>
+<path d="M418 56h25" stroke="#A3B5C1" stroke-width="2.4"/><path d="M449 56l-10-6v12z" fill="#A3B5C1"/>
+<rect x="306" y="26" width="112" height="60" rx="4" fill="#173A48" stroke="#EAF2F4" stroke-width="2"/><text x="362.0" y="63" text-anchor="middle" fill="#EAF2F4" font-size="20" font-weight="600">Silver</text>
+<path d="M564 56h25" stroke="#A3B5C1" stroke-width="2.4"/><path d="M595 56l-10-6v12z" fill="#A3B5C1"/>
+<rect x="452" y="26" width="112" height="60" rx="4" fill="#173A48" stroke="#EAF2F4" stroke-width="2"/><text x="508.0" y="63" text-anchor="middle" fill="#EAF2F4" font-size="20" font-weight="600">Gold</text>
+<path d="M648 8L698 56L648 104L598 56Z" fill="#1E4536" stroke="#83C299" stroke-width="2.4" stroke-linejoin="round"/><text x="648" y="63" text-anchor="middle" fill="#EAF2F4" font-size="20" font-weight="600">Gate</text>
+<path d="M362.0 86v32" stroke="#A3B5C1" stroke-width="2.4" stroke-dasharray="5 5"/><path d="M362.0 128l-6-10h12z" fill="#A3B5C1"/><rect x="286.0" y="130" width="152" height="46" rx="4" fill="none" stroke="#A3B5C1" stroke-width="2" stroke-dasharray="6 5"/><text x="362.0" y="160" text-anchor="middle" fill="#A3B5C1" font-size="19" font-weight="600">Quarantine</text>
+<path d="M648 104v14" stroke="#83C299" stroke-width="2.4"/><path d="M648 128l-6-10h12z" fill="#83C299"/><text x="648" y="158" text-anchor="middle" fill="#83C299" font-size="20" font-weight="600">Publish</text></g>
+</svg>

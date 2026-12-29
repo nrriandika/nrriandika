@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 236" width="720" height="236" role="img" aria-label="A parcel split on one branch and an attribute edit on another, merged so both changes are kept">
+<title>A parcel split on one branch and an attribute edit on another, merged so both changes are kept</title>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><path d="M96 160H624" stroke="#12304A" stroke-width="3"/><path d="M96 160C170 160 170 62 250 62H450C540 62 540 160 624 160" fill="none" stroke="#4B8B62" stroke-width="3"/>
+<path d="M32 138L106 130L122 178L40 190Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16"/><path d="M32 138L106 130L122 178L40 190Z" fill="#FFFFFF" stroke="#12304A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M306 40L380 32L396 80L314 92Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16"/><path d="M306 40L380 32L396 80L314 92Z" fill="#FFFFFF" stroke="#12304A" stroke-width="2.2" stroke-linejoin="round"/><path d="M342 36L356 86" stroke="#4B8B62" stroke-width="3.4"/>
+<path d="M306 138L380 130L396 178L314 190Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16"/><path d="M306 138L380 130L396 178L314 190Z" fill="#DCEAEA" stroke="#12304A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M600 138L674 130L690 178L608 190Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16"/><path d="M600 138L674 130L690 178L608 190Z" fill="#DCEAEA" stroke="#12304A" stroke-width="2.2" stroke-linejoin="round"/><path d="M636 134L650 184" stroke="#4B8B62" stroke-width="3.4"/>
+<text x="76" y="222" text-anchor="middle" fill="#526475" font-size="19" font-weight="600">Shared base</text>
+<text x="350" y="20" text-anchor="middle" fill="#4B8B62" font-size="19" font-weight="600">Branch A: split the block</text>
+<text x="350" y="222" text-anchor="middle" fill="#12304A" font-size="19" font-weight="600">Branch B: edit an attribute</text>
+<text x="644" y="222" text-anchor="middle" fill="#526475" font-size="19" font-weight="600">Merge: both</text></g>
+</svg>

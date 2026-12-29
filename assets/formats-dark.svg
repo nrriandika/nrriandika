@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226" width="720" height="226" role="img" aria-label="Storage layouts: Shapefile as separate files, GeoPackage as SQLite with an R-tree, GeoParquet as columnar row groups">
+<title>Storage layouts: Shapefile as separate files, GeoPackage as SQLite with an R-tree, GeoParquet as columnar row groups</title>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><path d="M32 22h60l16 16v42h-76z" fill="#173A48" stroke="#EAF2F4" stroke-width="2" stroke-linejoin="round"/><text x="70" y="62" text-anchor="middle" fill="#EAF2F4" font-size="18" font-weight="600">.shp</text>
+<path d="M124 22h60l16 16v42h-76z" fill="#173A48" stroke="#EAF2F4" stroke-width="2" stroke-linejoin="round"/><text x="162" y="62" text-anchor="middle" fill="#EAF2F4" font-size="18" font-weight="600">.shx</text>
+<path d="M32 92h60l16 16v42h-76z" fill="#173A48" stroke="#EAF2F4" stroke-width="2" stroke-linejoin="round"/><text x="70" y="132" text-anchor="middle" fill="#EAF2F4" font-size="18" font-weight="600">.dbf</text>
+<path d="M124 92h60l16 16v42h-76z" fill="#173A48" stroke="#EAF2F4" stroke-width="2" stroke-linejoin="round"/><text x="162" y="132" text-anchor="middle" fill="#EAF2F4" font-size="18" font-weight="600">.prj</text>
+<rect x="276" y="22" width="168" height="128" rx="3" fill="#0D1117" stroke="#EAF2F4" stroke-width="2"/>
+<rect x="368" y="34" width="64" height="15" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="368" y="56" width="64" height="15" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="368" y="78" width="64" height="15" fill="#1E4536" stroke="#83C299" stroke-width="2"/>
+<rect x="368" y="100" width="64" height="15" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="368" y="122" width="64" height="15" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<path d="M296 86L324 56M296 86L324 116M324 56L362 42M324 116L362 130M324 116L362 108" stroke="#A3B5C1" stroke-width="2" fill="none"/><path d="M296 86L324 56L366 86" stroke="#83C299" stroke-width="3" fill="none"/>
+<circle cx="296" cy="86" r="6" fill="#0D1117" stroke="#83C299" stroke-width="2.6"/>
+<circle cx="324" cy="56" r="6" fill="#0D1117" stroke="#83C299" stroke-width="2.6"/>
+<circle cx="324" cy="116" r="6" fill="#0D1117" stroke="#A3B5C1" stroke-width="2.6"/>
+<rect x="520" y="22" width="168" height="128" rx="3" fill="#0D1117" stroke="#EAF2F4" stroke-width="2"/>
+<rect x="531" y="33" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="561" y="33" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="591" y="33" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="621" y="33" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="651" y="33" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="531" y="70" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="561" y="70" width="25" height="31" fill="#1E4536" stroke="#83C299" stroke-width="2"/>
+<rect x="591" y="70" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="621" y="70" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="651" y="70" width="25" height="31" fill="#1E4536" stroke="#83C299" stroke-width="2"/>
+<rect x="531" y="107" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="561" y="107" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="591" y="107" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="621" y="107" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<rect x="651" y="107" width="25" height="31" fill="#173A48" stroke="#173A48" stroke-width="2"/>
+<text x="116" y="184" text-anchor="middle" fill="#EAF2F4" font-size="21" font-weight="600">Shapefile</text>
+<text x="116" y="210" text-anchor="middle" fill="#A3B5C1" font-size="18" font-weight="400">separate files</text>
+<text x="360" y="184" text-anchor="middle" fill="#EAF2F4" font-size="21" font-weight="600">GeoPackage</text>
+<text x="360" y="210" text-anchor="middle" fill="#A3B5C1" font-size="18" font-weight="400">SQLite + R-tree</text>
+<text x="604" y="184" text-anchor="middle" fill="#EAF2F4" font-size="21" font-weight="600">GeoParquet</text>
+<text x="604" y="210" text-anchor="middle" fill="#A3B5C1" font-size="18" font-weight="400">columnar row groups</text></g>
+</svg>
